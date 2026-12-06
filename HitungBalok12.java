@@ -24,8 +24,13 @@ public class HitungBalok12 {
         int Luas = pjg * lb;
         return Luas;
     }
-    static int hitungVolume(int tinggi, int a, int b) {
+    static int hitungVolume(int a, int b, int tinggi) {
         int volume = hitungLuas(a, b) * tinggi;
         return volume;
+    }
+
+    static int hitungLuasPermukaan(int pjg, int lb, int tinggi) {
+        int permukaan = 2 * (hitungLuas(pjg, lb) + hitungLuas(pjg, tinggi) + hitungLuas(lb, tinggi));
+        return permukaan;
     }
 }
